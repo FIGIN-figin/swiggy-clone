@@ -1,0 +1,14 @@
+node_modules/
+build/
+dist/
+.env
+.parcel-cache/
+
+
+*.log
+.env
+
+data.json
+db.json
+admin.json
+image.json

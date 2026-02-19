@@ -1,0 +1,33 @@
+{
+  "devDependencies": {
+    "npm-run-all": "^4.1.5",
+    "parcel": "^2.15.4"
+  },
+  "scripts": {
+    "start": "parcel hello.html",
+    "server1": "json-server --watch db.json --port 9000",
+    "server2": "json-server --watch data.json --port 7000",
+    "server3": "json-server --watch image.json --port 3000",
+    "server4": "json-server --watch admin.json --port 1000",
+    "server-all": "npm-run-all --parallel server1 server2 server3 server4"
+  },
+  "dependencies": {
+    "@fortawesome/fontawesome-free": "^7.0.1",
+    "cors": "^2.8.5",
+    "lucide-react": "^0.553.0",
+    "react": "^18.2.0",
+    "react-dom": "^18.3.1",
+    "react-infinite-scroll-component": "^6.1.0",
+    "react-router-dom": "^6.30.1",
+    "react-toastify": "^11.0.5"
+  },
+  "browserslist": [
+    "last 2 version"
+  ],
+  "name": "react",
+  "version": "1.0.0",
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": ""
+}
